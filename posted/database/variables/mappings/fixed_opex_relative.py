@@ -34,6 +34,11 @@ class FixedOPEXRelativeMapper(AbstractVariableGroupMapper):
     def _map(self, group: pd.DataFrame, cond_group: pd.Series) -> pd.DataFrame:
         cond_capex = group["variable"] == "CAPEX"
         if not cond_capex.any():
+            if (group["variable"] == "OPEX Fixed").any():
+                # The group already reports `OPEX Fixed` in absolute terms,
+                # so the relative rows are redundant and losing them in the
+                # mapping costs nothing.
+                return group
             self._add_warning("no_capex", cond_group)
             return group
 
