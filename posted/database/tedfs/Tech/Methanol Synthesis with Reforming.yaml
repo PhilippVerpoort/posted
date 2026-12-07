@@ -1,4 +1,9 @@
 columns:
+    component:
+        name: component
+        description: Allows to subdivide variables into further sub-components.
+        type: component
+        coded: False
     period: period
 variables:
     predefined:
