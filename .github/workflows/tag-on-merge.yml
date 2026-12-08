@@ -1,0 +1,70 @@
+name: Tag Dev Version on Merge
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+# Serialize runs so that concurrent merges do not compute the same dev number.
+concurrency:
+  group: tag-on-merge
+  cancel-in-progress: false
+
+jobs:
+  tag-dev:
+    runs-on: ubuntu-latest
+    # Do not add a dev tag on top of a release commit
+    if: "!startsWith(github.event.head_commit.message, 'Version bump')"
+    steps:
+      - name: Checkout full history and tags
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+          persist-credentials: false
+
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.POSTED_BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.POSTED_BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+
+      - name: Create and push next dev tag
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+        run: |
+          user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+
+          # Latest release tag (ignoring dev tags); dev builds belong to the
+          # next patch version, so that they sort after the release (PEP 440).
+          LATEST_RELEASE=$(git tag --list "v[0-9]*" --sort=-v:refname | grep -v '\.dev' | head -n 1 || true)
+          if [ -z "$LATEST_RELEASE" ]; then
+            LATEST_RELEASE="v0.0.0"
+          fi
+
+          IFS=. read -r MAJOR MINOR PATCH <<< "${LATEST_RELEASE#v}"
+          BASE_VER="${MAJOR}.${MINOR}.$((PATCH + 1))"
+
+          # Find highest .devN for this base version
+          MAX_DEV=0
+          for t in $(git tag --list "v${BASE_VER}.dev*"); do
+            n="${t##*.dev}"
+            if [[ "$n" =~ ^[0-9]+$ ]] && [ "$n" -gt "$MAX_DEV" ]; then
+              MAX_DEV="$n"
+            fi
+          done
+
+          NEW_TAG="v${BASE_VER}.dev$((MAX_DEV + 1))"
+
+          git tag "$NEW_TAG"
+          AUTH="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -c http.extraHeader="Authorization: Basic ${AUTH}" \
+            push "https://github.com/${GITHUB_REPOSITORY}.git" "$NEW_TAG"

@@ -1,6 +1,6 @@
 [project]
 name = "posted"
-version = "0.6.0"
+dynamic = ["version"]
 description = "POSTED: Potsdam open-source techno-economic database"
 authors = [
     { name = "Philipp C. Verpoort", email = "philipp.verpoort@pik-potsdam.de" },
@@ -54,7 +54,7 @@ docs = [
 cet-units = { git = "https://github.com/PhilippVerpoort/cet-units.git", rev = "v0.3.0" }
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=68", "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
@@ -66,6 +66,10 @@ include = ["posted*"]
 
 [tool.setuptools.package-data]
 "posted" = ["database/**"]
+
+[tool.setuptools_scm]
+version_scheme = "guess-next-dev"
+local_scheme = "no-local-version"
 
 [tool.ruff]
 line-length = 79

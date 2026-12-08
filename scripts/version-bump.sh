@@ -54,10 +54,13 @@ if git rev-parse -q --verify "refs/tags/${tag}" >/dev/null; then
     exit 1
 fi
 
-# --- Update metadata files ---------------------------------------------------
+latest="$(git tag --list 'v[0-9]*' --sort=-v:refname | grep -v '\.dev' | head -n 1 || true)"
+if [[ -n "$latest" && "$(printf '%s\n%s\n' "${latest#v}" "$version" | sort -V | tail -n 1)" != "$version" ]]; then
+    echo "Error: version '${version}' is not greater than latest release '${latest}'." >&2
+    exit 1
+fi
 
-# pyproject.toml: version = "X.Y.Z"
-sed -i -E "s/^version = \"[^\"]*\"/version = \"${version}\"/" pyproject.toml
+# --- Update metadata files ---------------------------------------------------
 
 # .zenodo.json: "version": "X.Y.Z" and "publication_date": "YYYY-MM-DD"
 sed -i -E "s/(\"version\": \")[^\"]*(\")/\1${version}\2/" .zenodo.json
@@ -70,11 +73,11 @@ sed -i -E "s/^date-released: .*/date-released: ${release_date}/" CITATION.cff
 # --- Show the diff for confirmation ------------------------------------------
 
 echo "Updated metadata files to version ${version} (released ${release_date}):"
-git --no-pager diff -- pyproject.toml .zenodo.json CITATION.cff
+git --no-pager diff -- .zenodo.json CITATION.cff
 
 # --- Commit and tag ----------------------------------------------------------
 
-git add pyproject.toml .zenodo.json CITATION.cff
+git add .zenodo.json CITATION.cff
 git commit -m "Version bump."
 git tag -a "${tag}" -m "${tag_message}"
 
