@@ -22,7 +22,7 @@ class ActivitiesMapper(AbstractVariableGroupMapper):
     def _condition(self) -> pd.Series:
         self._cond_activity = pd.concat(
             [
-                self._df["variable"].str.match(pattern)
+                self._df["variable"].str.fullmatch(pattern)
                 for pattern in self._activities
             ],
             axis=1,
@@ -33,7 +33,7 @@ class ActivitiesMapper(AbstractVariableGroupMapper):
 
         self._cond_capacity = pd.concat(
             [
-                self._df["variable"].str.match(pattern)
+                self._df["variable"].str.fullmatch(pattern)
                 for pattern in self._capacities
             ],
             axis=1,
