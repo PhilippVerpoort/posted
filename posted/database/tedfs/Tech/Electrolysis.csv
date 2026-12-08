@@ -98,3 +98,4 @@ Vartiainen-2022,Page 4,AEL,100 MW,2030,GLO,Output|Hydrogen,Input|Electricity,70,
 Vartiainen-2022,Page 4,AEL,100 MW,2040,GLO,Output|Hydrogen,Input|Electricity,73,,percent kWh_H2_LHV,100,percent kWh,10% LR decrease
 Vartiainen-2022,Page 4,AEL,100 MW,2050,GLO,Output|Hydrogen,Input|Electricity,76,,percent kWh_H2_LHV,100,percent kWh,10% LR decrease
 IEA-H2-2026,"Page 97, Figure 3.12/ Page 98, first paragraph",AEL,N/S,2025,CHN,CAPEX,Input Capacity|Electricity,800,300,USD_2025,1,kW,Reported as range with 500 as lower and 1100 as upper threshold.
+IEA-H2-2026,Assumptions Annex p. 6,AEL,N/S,2025,CHN,Output|Hydrogen,Input|Electricity,17.7,,kg_H2,1,MWh,"IEA reports the CAPEX of this row per kW electrical input. Added the hydrogen output implied by the 59% LHV efficiency IEA assumes for China in 2025 (Assumptions Annex): 33.33 kWh/kg / 0.59 = 56.5 kWh/kg H2 = 17.7 kg/MWh, so the CAPEX can be re-based to the output capacity."
