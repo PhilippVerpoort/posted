@@ -44,6 +44,7 @@ Vogl-2018,"Page 4 of 10, Document Page 739, Section 2.1",*,*,#,2018,Input|Graphi
 Vogl-2018,"Page 3 of 10, Document Page 738, Section 2",*,*,#,2018,Input|Lime,Output|Steel Liquid,50,,kg,1,t,
 Vogl-2018,"Page 4 of 10, Document Page 739, Section 2.1",*,*,Operation and maintenance incl. refractory lining w/o labour,2018,OPEX Fixed,Output Capacity|Steel Liquid,5.52,,EUR_2010/a,1,t/year,"Manually calculated, is originally defined as 3% of CAPEX."
 Vogl-2018,"Page 4 of 10, Document Page 739, Section 2.1",*,*,Labour,2018,OPEX Fixed Specific,Output|Steel Liquid,53.2,,EUR_2010,1,t,
+Vogl-2018,"Page 4 of 10, Document Page 739, Section 2.1; Page 6 of 10, Document Page 741, Section 3.4",*,*,#,2018,FLH,,8760,,hour,,,"Not stated explicitly for the EAF: Vogl et al. state 8760 operating hours only for the electrolyser and describe the EAF as a batch process. The value is inferred from the sizing in Section 3.4: 129 MW of EAF capacity for a 1.5 Mt/year plant at 0.753 MWh/t (Section 3.1) gives 129 MW x 8760 h = 1.13 TWh/year = 0.753 MWh/t x 1.5 Mt."
 Worrell-2007,Table 2.1.5,Primary,*,#,2007,Input|Electricity,Output|Steel Liquid,1.7,,GJ,1,t,
 Worrell-2007,Section 2.1.4,Secondary,*,Electric arc,2007,Input|Electricity,Output|Steel Liquid,409,,kWh,1,t,
 Worrell-2007,Section 2.1.4,Secondary,*,Gas cleaning and ladle refining,2007,Input|Electricity,Output|Steel Liquid,65,,kWh,1,t,
