@@ -8,14 +8,14 @@ Contributions to the data curated in POSTED and to the functionalities implement
 
 ## By creating a pull request on GitHub
 
-POSTED — including its public database and the source code of its underlying Python framework — is managed on a [public GitHub repository](https://github.com/PhilippVerpoort/posted).
+POSTED — including its public database and the source code of its underlying Python framework — is managed on a [public GitHub repository](https://github.com/pik-piam/posted).
 
 You can contribute your data directly by:
 
-* [Forking POSTED on GitHub](https://github.com/PhilippVerpoort/posted/fork)
+* [Forking POSTED on GitHub](https://github.com/pik-piam/posted/fork)
 * Clone your fork and make local edits
 * Commit your changes to your forked repository
-* Create a pull request [here](https://github.com/PhilippVerpoort/posted/pulls)
+* Create a pull request [here](https://github.com/pik-piam/posted/pulls)
 
 Generic information on creating pull requests can be found [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 

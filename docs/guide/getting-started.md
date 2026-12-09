@@ -9,19 +9,19 @@ title: Getting Started
 POSTED requires Python 3.11 or 3.12. The package can be installed via `pip` directly from GitHub.
 
 ```bash
-pip install git+https://github.com/PhilippVerpoort/posted.git
+pip install git+https://github.com/pik-piam/posted.git
 ```
 
 To install a specific release, append the tag name.
 
 ```bash
-pip install git+https://github.com/PhilippVerpoort/posted.git@v0.6.0
+pip install git+https://github.com/pik-piam/posted.git@v0.6.0
 ```
 
 Alternatively, clone the repository and install it locally. This is the recommended way for contributors.
 
 ```bash
-git clone https://github.com/PhilippVerpoort/posted.git
+git clone https://github.com/pik-piam/posted.git
 cd posted
 pip install -e .
 ```

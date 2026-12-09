@@ -4,7 +4,7 @@ title: Units
 
 # Units
 
-POSTED does not implement its own unit system. It relies on [`cet-units`](https://philippverpoort.github.io/cet-units/latest/), a unit registry for climate, energy, and technology applications that extends the [`pint`](https://pint.readthedocs.io/) library. Every unit string in a TEDF must be understood by this registry. This page summarises the parts of the notation that matter for POSTED. The full documentation is available on the `cet-units` website.
+POSTED does not implement its own unit system. It relies on [`cet-units`](https://pik-piam.github.io/cet-units/latest/), a unit registry for climate, energy, and technology applications that extends the [`pint`](https://pint.readthedocs.io/) library. Every unit string in a TEDF must be understood by this registry. This page summarises the parts of the notation that matter for POSTED. The full documentation is available on the `cet-units` website.
 
 ## Plain units
 

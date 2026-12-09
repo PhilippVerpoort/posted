@@ -43,6 +43,6 @@ if IS_DOCS:
 def link_public_github(var: str):
     var_path = var.replace("|", "/")
     file_path = f"posted/database/tedfs/{var_path}.csv"
-    url = "https://github.com/PhilippVerpoort/posted/blob/main/" + file_path
+    url = "https://github.com/pik-piam/posted/blob/main/" + file_path
     # return f"[{file_path}]({url})"
     return f'<a href="{url}">{file_path}</a>'
