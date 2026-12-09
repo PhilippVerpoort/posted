@@ -8,7 +8,7 @@ This section specifies the files that make up a POSTED database. The ideas behin
 
 ## Databases
 
-**POSTED is extensible via public and private databases.** The public database is part of the [public GitHub repository](https://github.com/PhilippVerpoort/posted/tree/main/posted/database) (in the `posted/database` directory) and is installed together with the package. Private project-specific databases can be added to POSTED by adding a respective database path to the `databases` dictionary before executing any other POSTED code.
+**POSTED is extensible via public and private databases.** The public database is part of the [public GitHub repository](https://github.com/pik-piam/posted/tree/main/posted/database) (in the `posted/database` directory) and is installed together with the package. Private project-specific databases can be added to POSTED by adding a respective database path to the `databases` dictionary before executing any other POSTED code.
 
 ```python
 from pathlib import Path
@@ -68,7 +68,7 @@ The TEDF base format contains the following columns. They are present in every T
 | `reference_variable` | no | The reference variable, relative to the parent variable. Used for variables that are reported in reference to other variables, e.g. CAPEX per rated capacity or energy input per unit of product. |
 | `value` | yes | The value corresponding to the reported variable. |
 | `uncertainty` | no | The uncertainty corresponding to the reported variable, in the same unit as the value. |
-| `unit` | yes | The unit corresponding to the reported variable. Must be a valid unit string known to [`cet-units`](https://philippverpoort.github.io/cet-units/latest/). See [Units](units.md). |
+| `unit` | yes | The unit corresponding to the reported variable. Must be a valid unit string known to [`cet-units`](https://pik-piam.github.io/cet-units/latest/). See [Units](units.md). |
 | `reference_value` | no | The value corresponding to the reference variable. Only permitted if `reference_variable` is set. |
 | `reference_unit` | no | The unit corresponding to the reference variable. Only permitted if `reference_variable` is set. Must be a valid unit string known to `cet-units`. |
 | `comment` | no | A free-text comment on the entry. This column should be used to report any conversion performed if the value originally reported by a source had to be modified before reporting, as well as additional assumptions or deviations from the original units. |
@@ -195,7 +195,7 @@ Lifetime:
 
 Variable names may contain placeholders for name segments. A segment `?name` matches exactly one segment of a variable name, e.g. `Input|?flow_type` matches `Input|Electricity` and `Input|Hydrogen`. A segment `*name` matches the remainder of a variable name including further `|` separators. Placeholders allow one definition to cover a family of variables.
 
-The public database provides the definition set `technology`, which covers the variables used by technology TEDFs: `CAPEX`, `OPEX Fixed`, `OPEX Fixed Specific`, `OPEX Fixed Relative`, `OPEX Variable`, `Lifetime`, `OCF`, `FLH`, `Input|?flow_type`, `Output|?flow_type`, `Input Capacity|?flow_type`, `Output Capacity|?flow_type`, `Total Input Capacity|?flow_type`, `Total Output Capacity|?flow_type`, `Emissions|?emission_type`, `Capture Rate`, and others. The current list is in [`technology.yaml`](https://github.com/PhilippVerpoort/posted/blob/main/posted/database/variables/definitions/technology.yaml).
+The public database provides the definition set `technology`, which covers the variables used by technology TEDFs: `CAPEX`, `OPEX Fixed`, `OPEX Fixed Specific`, `OPEX Fixed Relative`, `OPEX Variable`, `Lifetime`, `OCF`, `FLH`, `Input|?flow_type`, `Output|?flow_type`, `Input Capacity|?flow_type`, `Output Capacity|?flow_type`, `Total Input Capacity|?flow_type`, `Total Output Capacity|?flow_type`, `Emissions|?emission_type`, `Capture Rate`, and others. The current list is in [`technology.yaml`](https://github.com/pik-piam/posted/blob/main/posted/database/variables/definitions/technology.yaml).
 
 ## Variable mappings
 
