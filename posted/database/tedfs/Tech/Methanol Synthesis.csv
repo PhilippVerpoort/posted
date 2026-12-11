@@ -18,11 +18,11 @@ Soler-2022,Table 3,#,2020,Input|Electricity,Output|Methanol,1.07,,MJ,1,kg_MeOH,V
 Nyari-2020,Table 6,#,2018,Input|Electricity,Output|Methanol,0.175,,kWh,1,kg_MeOH,
 Stolz-2022,Table 5,#,2018,Input|Electricity,Output|Methanol,0.067,,kWh,1,kWh_MeOH_LHV,Found in supplementary information
 Perez-Fortes-2016,Table 1,#,2014,Input|Electricity,Output|Methanol,0.169,,MWh,1,t_MeOH,
-Perez-Fortes-2016,Table 1,#,2014,Input|Captured CO2,Output|Methanol,1.46,,t,1,t_MeOH,
-Bazzanella-2017,Section 4.4.3,#,2017,Input|Captured CO2,Output|Methanol,1.373,,t,1,t_MeOH,
-Soler-2022,Table 3,#,2015,Input|Captured CO2,Output|Methanol,1.4,,t,1,t_MeOH,Values based on Stefansson 2020
-Nyari-2020,Table 6,#,2018,Input|Captured CO2,Output|Methanol,1.397,,t,1,t_MeOH,
-Stolz-2022,Table 5,#,2018,Input|Captured CO2,Output|Methanol,0.27,,kg,1,kWh_MeOH_LHV,Found in supplementary information
+Perez-Fortes-2016,Table 1,#,2014,Input|Captured CO2,Output|Methanol,1.46,,t_CO2,1,t_MeOH,
+Bazzanella-2017,Section 4.4.3,#,2017,Input|Captured CO2,Output|Methanol,1.373,,t_CO2,1,t_MeOH,
+Soler-2022,Table 3,#,2015,Input|Captured CO2,Output|Methanol,1.4,,t_CO2,1,t_MeOH,Values based on Stefansson 2020
+Nyari-2020,Table 6,#,2018,Input|Captured CO2,Output|Methanol,1.397,,t_CO2,1,t_MeOH,
+Stolz-2022,Table 5,#,2018,Input|Captured CO2,Output|Methanol,0.27,,kg_CO2,1,kWh_MeOH_LHV,Found in supplementary information
 Perez-Fortes-2016,Table 1,#,2014,Input|Hydrogen,Output|Methanol,0.199,,t_H2,1,t_MeOH,
 Soler-2022,Table 3,#,2020,Input|Hydrogen,Output|Methanol,0.193,,t_H2,1,t_MeOH,Values based on Stefansson 2020
 Bazzanella-2017,Section 4.4.3,#,2017,Input|Hydrogen,Output|Methanol,189,,kg_H2,1,t_MeOH,
