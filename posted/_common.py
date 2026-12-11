@@ -44,5 +44,6 @@ ureg.define_flows(
         "NG",
         "NH3",
         "O2",
+        "CO2",
     ]
 )

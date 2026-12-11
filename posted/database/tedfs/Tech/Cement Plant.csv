@@ -5,7 +5,7 @@ DeLena-2019,Table 2,Integrated CaL,2019,#,Input|Electricity,Output|Cement,173.9,
 DeLena-2019,Table 2,Integrated CaL,2019,#,Input|Oxygen,Output|Cement,0.38,,kg_O2,1.36,kg,Manually converted from reference kg clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 4,Integrated CaL,2019,#,Lifetime,,25,,yr,,,
 DeLena-2019,Table 4,Integrated CaL,2019,#,OCF,,91.3,,percent,,,
-DeLena-2019,Table 2,Integrated CaL,2019,#,Output|Captured CO2,Output|Cement,997.1,,kg,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
+DeLena-2019,Table 2,Integrated CaL,2019,#,Output|Captured CO2,Output|Cement,997.1,,kg_CO2,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Integrated CaL,2019,CO2 purification unit,GHG Emissions|CO2,Output|Cement,31.3,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Integrated CaL,2019,Flue gas,GHG Emissions|CO2,Output|Cement,25.7,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 8,Integrated CaL,2019,O&M labour and insurances,OPEX Variable,Output|Cement,31.63,,EUR_2014,1.36,t,"Is actually fixed OPEX, variable def should be changed. Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737"
@@ -17,7 +17,7 @@ DeLena-2019,Table 2,No Capture,2019,#,Input|Electricity,Output|Cement,131.6,,kWh
 DeLena-2019,Table 2,No Capture,2019,#,Input|Oxygen,Output|Cement,0.51,,kg_O2,1.36,kg,Manually converted from reference kg clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 4,No Capture,2019,#,Lifetime,,25,,yr,,,
 DeLena-2019,Table 4,No Capture,2019,#,OCF,,91.3,,percent,,,
-DeLena-2019,Table 2,No Capture,2019,#,Output|Captured CO2,Output|Cement,0,,kg,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
+DeLena-2019,Table 2,No Capture,2019,#,Output|Captured CO2,Output|Cement,0,,kg_CO2,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,No Capture,2019,CO2 purification unit,GHG Emissions|CO2,Output|Cement,0,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,No Capture,2019,Flue gas,GHG Emissions|CO2,Output|Cement,865.2,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 8,No Capture,2019,O&M labour and insurances,OPEX Variable,Output|Cement,18.67,,EUR_2014,1.36,t,"Is actually fixed OPEX, variable def should be changed. Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737"
@@ -28,7 +28,7 @@ DeLena-2019,Table 2,Tail-end 20%,2019,#,Input|Coal,Output|Cement,8.72,,MJ_coal_L
 DeLena-2019,Table 2,Tail-end 20%,2019,#,Input|Oxygen,Output|Cement,0.51,,kg_O2,1.36,kg,Manually converted from reference kg clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 4,Tail-end 20%,2019,#,Lifetime,,25,,yr,,,
 DeLena-2019,Table 4,Tail-end 20%,2019,#,OCF,,91.3,,percent,,,
-DeLena-2019,Table 2,Tail-end 20%,2019,#,Output|Captured CO2,Output|Cement,1256.6,,kg,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
+DeLena-2019,Table 2,Tail-end 20%,2019,#,Output|Captured CO2,Output|Cement,1256.6,,kg_CO2,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Tail-end 20%,2019,#,Output|Electricity,Output|Cement,110.3,,kWh,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Tail-end 20%,2019,CO2 purification unit,GHG Emissions|CO2,Output|Cement,39,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Tail-end 20%,2019,Flue gas,GHG Emissions|CO2,Output|Cement,79.5,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
@@ -41,7 +41,7 @@ DeLena-2019,Table 2,Tail-end 50%,2019,#,Input|Electricity,Output|Cement,57.7,,kW
 DeLena-2019,Table 2,Tail-end 50%,2019,#,Input|Oxygen,Output|Cement,0.44,,kg_O2,1.36,kg,Manually converted from reference kg clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 4,Tail-end 50%,2019,#,Lifetime,,25,,yr,,,
 DeLena-2019,Table 4,Tail-end 50%,2019,#,OCF,,91.3,,percent,,,
-DeLena-2019,Table 2,Tail-end 50%,2019,#,Output|Captured CO2,Output|Cement,1155.5,,kg,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
+DeLena-2019,Table 2,Tail-end 50%,2019,#,Output|Captured CO2,Output|Cement,1155.5,,kg_CO2,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Tail-end 50%,2019,CO2 purification unit,GHG Emissions|CO2,Output|Cement,31.1,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 2,Tail-end 50%,2019,Flue gas,GHG Emissions|CO2,Output|Cement,48,,kg CO2eq,1.36,t,Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737
 DeLena-2019,Table 8,Tail-end 50%,2019,O&M labour and insurances,OPEX Variable,Output|Cement,30.64,,EUR_2014,1.36,t,"Is actually fixed OPEX, variable def should be changed. Manually converted from reference ton clinker to cement using the reported clinker/cement factor of 0.737"
